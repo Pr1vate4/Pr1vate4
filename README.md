@@ -110,6 +110,23 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 
 ---
 
+## Education & Achievements
+
+* College of Programming and Cybersecurity, RTU MIREA
+  **Network and System Administration**, 2025–2029
+* English: B1
+* 3rd place at the international championship “High-Tech: Skills of the Future” in the Digital Transformation skill (2026)
+* 4th place out of 35 teams at the PROD Industrial Software Development Hackathon (2026)
+* DANO Olympiad finalist
+* Winner of Nuclear IT Hack 2026 by MEPHI
+* “Reshis!” tournament finalist in the Development track
+* Regional stage participant of the Russian Olympiad in Informatics
+* Hackathon participant: Ostrovok!, Nuclear Hack
+* 13th place out of 200+ teams in a Foxford hackathon for building a Python platformer
+* Programming since the age of 13, with experience in pet projects, team projects, and hackathons
+
+---
+
 ## Featured Projects
 
 ### ЯВЬ (YAV) — digital content provenance & credibility analysis
@@ -191,6 +208,22 @@ Project highlights:
 * Checked model behavior on regional subsets including Europe and Asia
 
 > Status: DANO Olympiad finalist project.
+
+---
+
+### PetCare — digital pet health & care platform
+
+**Stack:** Go, PostgreSQL, React, TypeScript, Vite, Swift, SwiftUI, Docker Compose, Caddy, RustFS, OpenAPI, GitLab CI
+
+A team project for managing pet health records, care schedules, treatment plans, and digital veterinary passports, with a web application and a native iOS app.
+
+Key implementation areas:
+
+* Go REST API, PostgreSQL persistence, and S3-compatible file storage
+* Health history, care reminders, veterinary passport PDF export, and AI-assisted document analysis
+* Unified monorepo with containerized web/backend infrastructure and a shared OpenAPI contract
+
+> Status: team project; web and backend integrated, iOS currently uses local storage.
 
 ---
 
@@ -278,21 +311,6 @@ I am currently strengthening my SRE / DevOps skillset through project-based prac
 * Terraform and Ansible basics through infrastructure examples
 
 My goal is not just to know tool names, but to understand how they work in a real service.
-
----
-
-## Education & Achievements
-
-* College of Programming and Cybersecurity, RTU MIREA
-  **Network and System Administration**, 2025–2029
-* English: B1
-* DANO Olympiad finalist
-* Winner of Nuclear IT Hack 2026 by MEPHI
-* “Reshis!” tournament finalist in the Development track
-* Regional stage participant of the Russian Olympiad in Informatics
-* Hackathon participant: Ostrovok!, Nuclear Hack
-* 13th place out of 200+ teams in a Foxford hackathon for building a Python platformer
-* Programming since the age of 13, with experience in pet projects, team projects, and hackathons
 
 ---
 
