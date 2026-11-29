@@ -121,7 +121,6 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 * Winner of Nuclear IT Hack 2026 by MEPHI
 * “Reshis!” tournament finalist in the Development track
 * Regional stage participant of the Russian Olympiad in Informatics
-* Hackathon participant: Ostrovok!, Nuclear Hack
 * 13th place out of 200+ teams in a Foxford hackathon for building a Python platformer
 * Programming since the age of 13, with experience in pet projects, team projects, and hackathons
 
