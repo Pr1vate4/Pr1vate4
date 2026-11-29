@@ -115,7 +115,8 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 * College of Programming and Cybersecurity, RTU MIREA
   **Network and System Administration**, 2025–2029
 * English: B1
-* 3rd place at the international championship “High-Tech: Skills of the Future” in the Digital Transformation skill (2026)
+* 3rd place at the international championship “High-Tech: Skills of the Future” in the Digital Transformation skill (2026)  
+  [![High-Tech Skills Passport](https://img.shields.io/badge/High--Tech-Skills%20Passport-2563EB?style=for-the-badge)](https://api.inpdp.org/skills-passport/QriL4VgcQaKecdua)
 * 4th place out of 35 teams at the PROD Industrial Software Development Hackathon (2026)
 * DANO Olympiad finalist
 * Winner of Nuclear IT Hack 2026 by MEPHI
