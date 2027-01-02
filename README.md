@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Artem Vasilev 👋</h1>
 
 <h3 align="center">
-  Site Reliability Engineer @ <a href="https://www.tbank.ru/">T-Bank</a>
+  Site Reliability Engineer @ T-Bank💛
 </h3>
 
 <p align="center">
