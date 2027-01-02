@@ -55,6 +55,7 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge\&logo=nginx\&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge\&logo=githubactions\&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge\&logo=gitlab\&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=Prometheus\&logoColor=white)
 ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge\&logo=grafana\&logoColor=white)
 ![Grafana Loki](https://img.shields.io/badge/Grafana%20Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -212,22 +213,6 @@ Project highlights:
 
 ---
 
-### PetCare — digital pet health & care platform
-
-**Stack:** Go, PostgreSQL, React, TypeScript, Vite, Swift, SwiftUI, Docker Compose, Caddy, RustFS, OpenAPI, GitLab CI
-
-A team project for managing pet health records, care schedules, treatment plans, and digital veterinary passports, with a web application and a native iOS app.
-
-Key implementation areas:
-
-* Go REST API, PostgreSQL persistence, and S3-compatible file storage
-* Health history, care reminders, veterinary passport PDF export, and AI-assisted document analysis
-* Unified monorepo with containerized web/backend infrastructure and a shared OpenAPI contract
-
-> Status: team project; web and backend integrated, iOS currently uses local storage.
-
----
-
 ### PipeTodo — SRE / DevOps practice project
 
 **Stack:** Go, PostgreSQL, Docker Compose, Makefile, GitLab CI, NGINX, Prometheus, Grafana, Minikube, VPS, HTTPS
@@ -298,6 +283,52 @@ What I worked on:
 * User flows and interaction logic
 * PostgreSQL integration
 * Coordination of interfaces inside a team
+
+---
+
+### [PetCare](https://github.com/Pr1vate4/PetCare) — digital pet health & care platform
+
+**Stack:** Go, PostgreSQL, React, TypeScript, Vite, Swift, SwiftUI, Docker Compose, Caddy, RustFS, OpenAPI, GitHub Actions
+
+A team project for managing pet health records, care schedules, treatment plans, and digital veterinary passports, with a web application and a native iOS app.
+
+Key implementation areas:
+
+* Go REST API, PostgreSQL persistence, and S3-compatible file storage
+* Health history, care reminders, veterinary passport PDF export, and AI-assisted document analysis
+* Unified monorepo with containerized web/backend infrastructure and a shared OpenAPI contract
+
+> Status: the web app connects to the Go API. The iOS app currently stores records on the device.
+
+---
+
+### [KonturMed](https://github.com/Pr1vate4/KonturMed) — patient preparation for diagnostic procedures
+
+**Stack:** React, TypeScript, Vite, Tailwind CSS, `localStorage`
+
+An interactive prototype that helps patients prepare for a gastroscopy and lets clinic staff track their progress.
+
+Key features:
+
+* Step-by-step preparation plans for procedures with and without sedation
+* Patient questionnaires, medication schedules, and a way to ask the clinic questions
+* A staff dashboard for reviewing patient responses, checking progress, and answering questions
+
+> Status: browser-only prototype with simulated patient data.
+
+---
+
+### [LeetCode-solving](https://github.com/Pr1vate4/LeetCode-solving) — algorithms and SQL practice
+
+**Stack:** Python, SQL, JavaScript
+
+My collection of LeetCode solutions, organized by topic and difficulty. I follow the NeetCode roadmap for algorithms and work through SQL and JavaScript exercises alongside it.
+
+Topics covered:
+
+* Arrays, hash maps, binary search, and stacks
+* Two pointers and sliding windows
+* SQL joins, filtering, grouping, and aggregation
 
 ---
 
