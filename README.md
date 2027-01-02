@@ -118,11 +118,12 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 * 3rd place at the international championship “High-Tech: Skills of the Future” in the Digital Transformation skill (2026)  
   [![High-Tech Skills Passport](https://img.shields.io/badge/High--Tech-Skills%20Passport-2563EB?style=for-the-badge)](https://api.inpdp.org/skills-passport/QriL4VgcQaKecdua)
 * 4th place out of 35 teams at the PROD Industrial Software Development Hackathon (2026)
-* DANO Olympiad finalist
+* DANO Olympiad finalist - 2024
 * Winner of Nuclear IT Hack 2026 by MEPHI
 * “Reshis!” tournament finalist in the Development track
-* Regional stage participant of the Russian Olympiad in Informatics
-* 13th place out of 200+ teams in a Foxford hackathon for building a Python platformer
+* Regional stage participant of the Russian Olympiad in Informatics - 2023
+* National Student Leadership Award Winner — Tvoy Khod 2026
+* 13th place out of 200+ teams in a Foxford hackathon for building a Python platformer - 2024
 * Programming since the age of 13, with experience in pet projects, team projects, and hackathons
 
 ---
