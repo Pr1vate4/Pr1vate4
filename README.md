@@ -271,6 +271,23 @@ What I practiced:
 
 ---
 
+### [OpenWrt Router Automation](https://github.com/Pr1vate4/custom-router-vpn-infra) — selective VPN routing and DNS filtering
+
+**Stack:** OpenWrt, Shell, Python, nftables, dnsmasq, Xray (VLESS), adblock-fast, GitHub Actions
+
+I built a set of scripts for my Xiaomi AX3000T so TVs, VR headsets, phones, and computers can share one routing configuration. The router sends selected traffic through Xray and keeps selected games and voice calls on a direct connection.
+
+What I worked on:
+
+* Wrote [routing policies](https://github.com/Pr1vate4/custom-router-vpn-infra/tree/main/router/policies) that use DNS results and nftables sets to select IPv4 and IPv6 destinations
+* Added [health checks](https://github.com/Pr1vate4/custom-router-vpn-infra/blob/main/router/rootfs/usr/sbin/router-vpn-health) for DNS resolution, proxy listeners, firewall tables, and routing rules
+* Built a [Python CLI](https://github.com/Pr1vate4/custom-router-vpn-infra/blob/main/tools/routerctl.py) to validate private settings, generate deployment files, and take snapshots before updates
+* Added regression tests for routing exceptions and configured GitHub Actions to run tests, build an example configuration, and scan Git history for sensitive data
+
+> Status: running on my home network. Device-specific settings and credentials stay outside Git.
+
+---
+
 ### Telegram bots for company
 
 **Stack:** Python, Flask, Telegram Bot API, PostgreSQL
@@ -360,4 +377,3 @@ I'm open to internship opportunities in **SRE**, **Platform Engineering**, **Dev
 * Telegram: [@Pr1vate188](https://t.me/Pr1vate188)
 * GitHub: [github.com/Pr1vate4](https://github.com/Pr1vate4)
 * Email: [Vasiliev.artem.a@gmail.com](mailto:vasiliev.artem.a@gmail.com)
- 
