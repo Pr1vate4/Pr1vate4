@@ -1,9 +1,11 @@
 <h1 align="center">Hi, I'm Artem Vasilev 👋</h1>
 
-<h3 align="center">Junior SRE / Platform Engineer · DevOps-minded Fullstack Developer</h3>
+<h3 align="center">
+  Site Reliability Engineer @ <a href="https://www.tbank.ru/">T-Bank</a>
+</h3>
 
 <p align="center">
-  I build backend services, containerize them, deploy them on Linux servers, and practice reliability engineering through real pet and team projects.
+  Platform Engineering · DevOps · Backend Development · fullstack Development
 </p>
 
 <p align="center">
