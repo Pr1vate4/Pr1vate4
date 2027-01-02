@@ -28,7 +28,7 @@
 
 ## About me
 
-I'm a beginner **SRE / Platform Engineer** focused on building, running, monitoring, and debugging applications.
+I'm **SRE / Platform Engineer** focused on building, running, monitoring, and debugging applications.
 
 My main interests are:
 
