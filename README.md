@@ -131,7 +131,7 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 
 ## My Projects
 
-### ЯВЬ (YAV) — digital content provenance & credibility analysis
+### [ЯВЬ (YAV)](https://github.com/Pr1vate4/YAV) — digital content provenance & credibility analysis
 
 **Stack:** Python, React, TypeScript, Vite, Appwrite Cloud, Pydantic, Pytest, Gemini API
 
@@ -152,7 +152,7 @@ What I worked on:
 
 ---
 
-### ERA5-Minimum — neural compression research for weather data
+### [ERA5-Minimum](https://github.com/Pr1vate4/era5-minimum) — neural compression research for weather data
 
 **Stack:** Python, FastAPI, React, TypeScript, Vite, Three.js, Docker Compose, Makefile, Prometheus, Grafana, ERA5
 
@@ -192,7 +192,7 @@ Key implementation areas:
 
 ---
 
-### DANO — football national team success research
+### [DANO](https://github.com/Pr1vate4/DANO) — football national team success research
 
 **Stack:** Python, Pandas, Jupyter, Excel, data visualization, regression analysis
 
@@ -233,7 +233,7 @@ What I worked on:
 
 ---
 
-### Novogramm — fullstack social network
+### [Novogramm](https://github.com/devlifeee/Novogramm) — fullstack social network
 
 **Stack:** Flask, React, PostgreSQL, Docker Compose, NGINX, Github Actions, Prometheus
 
