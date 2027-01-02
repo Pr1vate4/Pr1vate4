@@ -128,7 +128,7 @@ I write backend services mostly in **Go** and **Python**, and I use my projects 
 
 ---
 
-## Featured Projects
+## My Projects
 
 ### ЯВЬ (YAV) — digital content provenance & credibility analysis
 
