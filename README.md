@@ -267,7 +267,7 @@ What I worked on:
 
 ---
 
-### Linux server mini-infrastructure
+### Linux server infrastructure
 
 **Stack:** Ubuntu Server, SSH, Docker, NGINX, Certbot, systemd, Node Exporter
 
